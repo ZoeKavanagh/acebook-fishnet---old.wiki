@@ -33,6 +33,6 @@ We gave it an application name of fishnet, selected Ruby as the platform and upl
 4. Added an EC2 instance.
 
 
-SETUP THE ENV VARIABLES
+SETUP THE ENV VARIABLES and DB
 
 ## To follow...
